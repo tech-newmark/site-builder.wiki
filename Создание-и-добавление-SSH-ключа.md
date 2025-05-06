@@ -3,8 +3,8 @@
 Для создания SSH-ключа,вводим в терминале команду:
 ssh-keygen и далее следуем инструкции.
 
-Просмотр ключа в терминале:
-Linux: cat ~/.ssh/id_rsa.pub
-macOS: cat ~/.ssh/id_rsa.pub
-Windows: type ~\.ssh\id_rsa.pub
+### Просмотр ключа в терминале:
+- Linux: cat ~/.ssh/id_rsa.pub
+- macOS: cat ~/.ssh/id_rsa.pub
+- Windows: type ~\.ssh\id_rsa.pub
 
