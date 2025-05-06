@@ -8,3 +8,6 @@ ssh-keygen и далее следуем инструкции.
 - macOS: cat ~/.ssh/id_rsa.pub
 - Windows: type ~\.ssh\id_rsa.pub
 
+### Инструкция
+https://docs.github.com/ru/authentication/connecting-to-github-with-ssh
+
